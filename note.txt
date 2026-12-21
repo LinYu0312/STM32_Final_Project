@@ -1,0 +1,11 @@
+PC6 中間白色燈 PWM
+PC5 方向 前
+PA11 方向 後
+PC8 方向 左
+PA12 方向 右
+以上為LED輸出腳位
+
+PB9 PB8 SCL SDA 右方
+PB0 left button 左方34
+PB1 right button (右方24)
+PA0 ADC 可變電阻

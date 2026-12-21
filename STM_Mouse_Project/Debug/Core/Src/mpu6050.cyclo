@@ -1,0 +1,9 @@
+../Core/Src/mpu6050.c:43:16:to_int16	1
+../Core/Src/mpu6050.c:48:13:go_error	1
+../Core/Src/mpu6050.c:54:6:MPU6050_Start	1
+../Core/Src/mpu6050.c:60:6:MPU6050_Process	20
+../Core/Src/mpu6050.c:154:9:MPU6050_GetAngles	2
+../Core/Src/mpu6050.c:167:9:MPU6050_IsError	1
+../Core/Src/mpu6050.c:173:6:HAL_I2C_MemTxCpltCallback	2
+../Core/Src/mpu6050.c:178:6:HAL_I2C_MemRxCpltCallback	2
+../Core/Src/mpu6050.c:183:6:HAL_I2C_ErrorCallback	2
